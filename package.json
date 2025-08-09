@@ -1,0 +1,13 @@
+{
+  "name": "lkpd",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Docsify site for LKPD MA & MTs",
+  "scripts": {
+    "serve": "docsify serve docs",
+    "serve:open": "docsify serve docs --open"
+  },
+  "devDependencies": {
+    "docsify-cli": "^4.4.4"
+  }
+}

@@ -1,0 +1,18 @@
+- [Beranda](#/)
+- MA
+  - [LKPD MA](#/ma/README)
+  - Mata Pelajaran
+  - [Matematika](#/ma/matematika)
+  - [Fisika](#/ma/fisika)
+  - [Kimia](#/ma/kimia)
+  - [Biologi](#/ma/biologi)
+  - [Bahasa Indonesia](#/ma/bahasa-indonesia)
+  - [Bahasa Inggris](#/ma/bahasa-inggris)
+- MTs
+  - [LKPD MTs](#/mts/README)
+  - Mata Pelajaran
+  - [Matematika](#/mts/matematika)
+  - [IPA](#/mts/ipa)
+  - [IPS](#/mts/ips)
+  - [Bahasa Indonesia](#/mts/bahasa-indonesia)
+  - [Bahasa Inggris](#/mts/bahasa-inggris)
